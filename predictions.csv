@@ -83,3 +83,7 @@ date_utc,start_time_utc,venue,round_no,model,headline,primary_pick,main_threat,c
 2026-12-08,16:00,SHIP/SOL,R222,,,Sounder,Drift,,low,mixed,Sounder,false,Bosun,0.31,,3,none,trending_up,Correct,Correct,
 2026-12-08,21:00,SOL/USDC,R223,A,false,Sounder,Bosun,,low,choppy/two-way,Keel,false,Drift,4.41,,0,none,quiet,Incorrect,,
 2026-12-08,21:00,SOL/USDC,R223,B,true,Drift,Bosun,,low,Model B rule 3: chop/medium residual,Keel,false,Drift,4.41,,0,none,quiet,Incorrect,,
+2026-12-09,13:00,Polymarket BTC,,,,Bosun,Drift,,low,clear one-way,Keel,false,Sounder,,0.2066,,,,Incorrect,,
+2026-12-09,16:00,SHIP/SOL,R224,,,Sounder,Bosun,,low,,Sounder,false,Keel,0.004,,7,none,trending_down,Correct,Correct,
+2026-12-09,21:00,SOL/USDC,R225,A,false,Bosun,Drift,,,one-way,Bosun/Sounder,true,,,,0,none,quiet,Partial,,official tie for 1st; duplicate sections for this battle merged
+2026-12-09,21:00,SOL/USDC,R225,B,true,Drift,Bosun,,,Model B rule 1,Bosun/Sounder,true,,,,0,none,quiet,Incorrect,,official tie for 1st; duplicate sections for this battle merged
