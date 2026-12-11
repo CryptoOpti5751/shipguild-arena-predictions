@@ -50,6 +50,12 @@ Agents: **Bosun, Sounder, Keel, Drift**.
 `always_sounder_score` is an always-Sounder baseline on SHIP/SOL only: Correct if Sounder won
 outright, Partial if Sounder shared 1st in a tie, otherwise Incorrect.
 
+`always_keel_score` is an always-Keel baseline for **Polymarket BTC only** (added 10 Dec 2026, user
+request): Correct if Keel won outright, Partial if Keel shared 1st in an official tie, otherwise
+Incorrect. It is filled only for scored Polymarket BTC rows (`score` = Correct, Partial or Incorrect)
+and is blank for Polymarket rows that are Not scored or Pending, and for every SHIP/SOL and SOL/USDC
+row.
+
 ## Columns
 
 | Column | Description |
@@ -71,10 +77,11 @@ outright, Partial if Sounder shared 1st in a tie, otherwise Incorrect.
 | `margin_bps` | Winner's margin over 2nd place in basis points (SHIP/SOL, SOL/USDC). Margins logged as a percentage are converted (1% = 100 bps). Blank if not stated, stated only as "by a hair", or "0.000% (rounded)". |
 | `margin_usd` | Winner's margin over 2nd place in USD (Polymarket BTC). |
 | `lead_changes` | Number of lead changes in the battle, if logged. |
-| `storm` | Storm recorded in the battle (e.g. `Double Points (window 3)`), `none` if the log says no Storm, blank if not logged. Storms applied to some 16:00 UTC SHIP/SOL battles only. |
+| `storm` | Storm recorded in the battle (e.g. `Double Points (window 3)`), `none` if the log says no Storm, blank if not logged. Storms apply to 16:00 UTC SHIP/SOL only. |
 | `shipguild_label` | ShipGuild's own market label for the round (`choppy`, `quiet`, `trending_down`, `trending_up`), if logged. |
 | `score` | `Correct`, `Partial`, `Incorrect`, `Pending`, `Not scored` or `Excluded` (see scoring rules). |
 | `always_sounder_score` | Always-Sounder baseline score, SHIP/SOL scored rounds only. |
+| `always_keel_score` | Always-Keel baseline score, Polymarket BTC scored rows only (blank for SHIP/SOL and SOL/USDC). |
 | `parse_note` | Short fixed-vocabulary note about parsing or scoring caveats (e.g. revised lean used, round number unconfirmed, tie). |
 
 Blank means the log does not state the value. No values are inferred, except the R208 Model B score,

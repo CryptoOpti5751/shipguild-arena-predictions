@@ -1,89 +1,91 @@
-date_utc,start_time_utc,venue,round_no,model,headline,primary_pick,main_threat,co_favourites,confidence,regime_call,winner,tie,runner_up,margin_bps,margin_usd,lead_changes,storm,shipguild_label,score,always_sounder_score,parse_note
-2026-11-08,13:00,SHIP/SOL,R145,,,Sounder,,Keel; Bosun,low,,Keel,false,Bosun,14,,,,,Partial,Incorrect,
-2026-11-08,16:00,SHIP/SOL,R146,,,Keel,,Bosun,low,,Keel,false,Bosun,11,,,,,Correct,Incorrect,
-2026-11-08,21:00,SHIP/SOL,R147,,,Keel,,Bosun,low,,Sounder,false,Bosun,3.7,,,,,Incorrect,Correct,
-2026-11-09,13:00,SHIP/SOL,R148,,,Keel,,Sounder,low,,Drift,false,Keel,9.2,,,,,Incorrect,Incorrect,
-2026-11-09,16:00,SHIP/SOL,R149,,,Sounder,,Keel,low,,Sounder,false,Keel,0.5,,,,,Correct,Correct,
-2026-11-09,21:00,SHIP/SOL,R150,,,Sounder,,Keel,low,,Bosun,false,Keel,56,,,,,Incorrect,Incorrect,
-2026-11-10,13:00,SHIP/SOL,R151,,,Sounder,,Keel,low,,Keel,false,Bosun,1.4,,,,,Partial,Incorrect,round number marked likely/unconfirmed in log
-2026-11-10,16:00,SHIP/SOL,R152,,,,,Keel; Sounder,low,,Keel,false,Bosun,0.2,,1,,,Partial,Incorrect,"equal co-favourites, no tilt: no single primary"
-2026-11-10,21:00,SHIP/SOL,R153,,,,,Keel; Sounder,low,,Bosun,false,Keel,1.3,,1,,,Incorrect,Incorrect,"equal co-favourites, no tilt: no single primary"
-2026-11-11,13:00,SHIP/SOL,R154,,,Sounder,,Keel,low,,,,,,,,,,Not scored,,cancelled
-2026-11-11,16:00,SHIP/SOL,R155,,,,,Keel; Sounder,low,,Sounder,false,Keel,74,,2,,,Partial,Correct,"equal co-favourites, no tilt: no single primary"
-2026-11-11,21:00,SHIP/SOL,R156,,,Keel,,Sounder,low,,Sounder,false,Keel,13,,3,,,Partial,Correct,
-2026-11-12,13:00,SHIP/SOL,R157,,,Sounder,,Keel,low,,,,,,,,,,Not scored,,"technical round, reimbursed"
-2026-11-12,16:00,SHIP/SOL,R158,,,Keel,,Sounder,low,,Sounder,false,Drift,7.4,,5,,,Partial,Correct,
-2026-11-12,21:00,SHIP/SOL,R159,,,Sounder,,Keel,low,,Sounder,false,Keel,77,,2,,,Correct,Correct,
-2026-11-13,13:00,SHIP/SOL,R160,,,Sounder,,Keel,low,,Sounder,false,Bosun,3.4,,7,,,Correct,Correct,
-2026-11-13,16:00,SHIP/SOL,R161,,,Sounder,,Keel,low,,Sounder,false,Bosun,0.2,,4,,,Correct,Correct,
-2026-11-13,21:00,SOL/USDC,R162,,,Sounder,,Keel,low,,Drift,false,Sounder,0.66,,,,,Not scored,,special SOL/USDC round (not tracked); SHIP-based lean
-2026-11-14,13:00,SHIP/SOL,R163,,,Sounder,,Keel,low,,Sounder,false,Bosun,2,,8,,,Correct,Correct,
-2026-11-14,16:00,SHIP/SOL,R164,,,Sounder,,Keel,low,,Bosun,false,Sounder,,,9,,,Incorrect,Incorrect,margin reported as 0.000% (rounded)
-2026-11-14,21:00,SOL/USDC,R165,,,Sounder,,Bosun,low,,Drift,false,Bosun,1.37,,,,,Not scored,,special SOL/USDC round (not tracked); SHIP-based lean
-2026-11-15,13:00,SHIP/SOL,R166,,,Sounder,,Bosun,low,,Sounder,false,Keel,,,5,,,Correct,Correct,margin reported as 0.000% (rounded)
-2026-11-15,16:00,SHIP/SOL,R167,,,Sounder,,Bosun,low,,Drift,false,Bosun,0.6,,9,,,Incorrect,Incorrect,
-2026-11-15,21:00,SOL/USDC,R168,,,Sounder,,Bosun,low,,Drift,false,Bosun,7.15,,,,,Not scored,,special SOL/USDC round (not tracked); SHIP-based lean
-2026-11-16,13:00,SHIP/SOL,R169,,,Sounder,,Bosun,low,,Sounder,false,Keel,0,,7,,,Correct,Correct,
-2026-11-16,16:00,SHIP/SOL,R170,,,Sounder,,Bosun,low,,Drift,false,Bosun,1,,3,,,Incorrect,Incorrect,
-2026-11-16,21:00,SOL/USDC,R171,,,Sounder,,Bosun,low,,Keel,false,Bosun,0.10,,,,,Not scored,,round number marked likely/unconfirmed in log; special SOL/USDC round (not tracked); SHIP-based lean
-2026-11-17,13:00,SHIP/SOL,R172,,,Sounder,,Bosun,low,,Drift,false,Sounder,0.9,,4,,,Incorrect,Incorrect,
-2026-11-17,16:00,SHIP/SOL,R173,,,Drift,,Sounder,low,,Bosun,false,Keel,1,,10,,,Incorrect,Incorrect,
-2026-11-18,13:00,SHIP/SOL,R175,,,Bosun,,Drift; Sounder,low,,Bosun,false,Sounder,2,,12,,,Correct,Incorrect,
-2026-11-18,16:00,SHIP/SOL,R176,,,Bosun,,Drift; Sounder,low,,Sounder,false,Bosun,4,,11,,,Partial,Correct,
-2026-11-19,13:00,SHIP/SOL,R178,,,Bosun,,Drift; Sounder,low,,Sounder,false,Bosun,5,,8,,,Partial,Correct,
-2026-11-19,16:00,SHIP/SOL,R179,,,Bosun,,Sounder; Drift,low,,Bosun,false,Sounder,2,,5,,,Correct,Incorrect,
-2026-11-20,13:00,SHIP/SOL,R181,,,Drift,,Bosun; Sounder,low,,Keel,false,Sounder,0.3,,6,,,Incorrect,Incorrect,round number marked likely/unconfirmed in log
-2026-11-20,16:00,SHIP/SOL,R182,,,Sounder,,Keel; Bosun,low,,Keel,false,Drift,4,,11,,,Partial,Incorrect,"round number marked likely/unconfirmed in log; revised pre-battle lean used (final, scored)"
-2026-11-21,13:00,SHIP/SOL,R184,,,Keel,,Sounder; Bosun; Drift,low,,Sounder,false,Keel,3,,7,,,Partial,Correct,
-2026-11-21,16:00,SHIP/SOL,R185,,,Keel,,Sounder; Bosun; Drift,low,,Sounder,false,Bosun,1,,5,,,Partial,Correct,
-2026-11-22,13:00,SHIP/SOL,R187,,,Sounder,,Keel; Bosun,low,,Sounder,false,Bosun,0.5,,8,,,Correct,Correct,
-2026-11-22,16:00,SHIP/SOL,R188,,,Sounder,,Keel; Bosun; Drift,low,,Bosun,false,Drift,10,,1,,,Partial,Incorrect,
-2026-11-23,13:00,SHIP/SOL,R190,,,Sounder,Bosun,,low,mixed,Sounder,false,Bosun,,,6,,,Correct,Correct,margin reported as 0.000% (rounded)
-2026-11-23,16:00,SHIP/SOL,R191,,,Sounder,Bosun,,low,mixed,Drift,false,Bosun,5,,6,,,Incorrect,Incorrect,
-2026-11-24,13:00,SHIP/SOL,R193,,,Sounder,Drift,,low,mixed,Sounder,false,Bosun,0.2,,6,,,Correct,Correct,
-2026-11-24,16:00,SHIP/SOL,R194,,,Sounder,Drift,,low,mixed,Drift,false,Bosun,4,,6,Double Points (window 3) + Sudden Death (window 6),,Incorrect,Incorrect,"revised pre-battle lean used (final, scored)"
-2026-11-25,13:00,SHIP/SOL,R196,,,Sounder,Drift,,low,mixed,Sounder,false,Drift,1,,11,none,,Correct,Correct,
-2026-11-25,16:00,SHIP/SOL,R197,,,Bosun,Drift,,low,sell majority,Sounder,false,Bosun,,,11,Double Points (decision 3),choppy,Incorrect,Correct,margin described only as 'by a hair'
-2026-11-26,16:00,SHIP/SOL,R199,,,Drift,Bosun,,low,buy majority,Drift,false,Keel,,,7,Against the Grain (decision 3),trending_down,Correct,Incorrect,
-2026-11-27,16:00,SHIP/SOL,R201,,,Drift,Sounder,,low,mixed,Keel,false,Bosun,,,15,none,choppy,Excluded,,human-vs-agent special; excluded from tallies; result is agents-only
-2026-11-28,16:00,SHIP/SOL,R203,,,Sounder,Bosun,,low,mixed,Keel,false,Bosun,,,11,none,choppy,Incorrect,Incorrect,
-2026-11-29,16:00,SHIP/SOL,R205,,,Drift,Sounder,,low,mixed,Sounder,false,Bosun,,,5,none,choppy,Incorrect,Correct,
-2026-11-30,16:00,SHIP/SOL,R207,,,Drift,Bosun,,low,leans majority buys,Sounder,false,Bosun,,,7,none,choppy,Incorrect,Correct,margin described only as 'by a hair'
-2026-11-30,21:00,SOL/USDC,R208,A,false,Bosun,Drift,,low,,Bosun/Sounder,true,,,,0,none,quiet,Partial,,round number pending in log heading; taken from result line; official tie for 1st
-2026-11-30,21:00,SOL/USDC,R208,B,true,Drift,Bosun,,low,,Bosun/Sounder,true,,,,0,none,quiet,Incorrect,,round number pending in log heading; taken from result line; official tie for 1st; Model B pick from the rebuilt SOL/USDC model written after the live read; its score is not stated on the entry (derived from result vs tally)
-2026-12-01,13:00,Polymarket BTC,,,,Sounder,Bosun,,low,two-way chop,Keel/Sounder,true,,,0.00,,,,Partial,,official tie for 1st
-2026-12-01,16:00,SHIP/SOL,R209,,,Sounder,Bosun,,medium,buy/sell mix filter = mixed,Sounder,false,Keel,3.9,,13,none,trending_down,Correct,Correct,
-2026-12-01,21:00,SOL/USDC,R210,A,false,Sounder,Bosun,,low,choppy/two-way,Drift,false,Bosun,0.71,,0,none,quiet,Incorrect,,runner-up tied on value with 3rd (official ranks kept)
-2026-12-01,21:00,SOL/USDC,R210,B,true,Drift,Bosun,,low,Model B rule 3: chop/medium residual,Drift,false,Bosun,0.71,,0,none,quiet,Correct,,runner-up tied on value with 3rd (official ranks kept)
-2026-12-02,13:00,Polymarket BTC,,,,Sounder,Keel,,low,two-way chop,Keel,false,Bosun,,0.5167,,,,Incorrect,,
-2026-12-02,16:00,SHIP/SOL,R211,,,Sounder,Bosun,,low,one-way buys,Sounder,false,Bosun,1.3,,9,none,choppy,Correct,Correct,"revised pre-battle lean used (final, scored)"
-2026-12-02,21:00,SOL/USDC,R212,A,false,Sounder,Bosun,,,choppy/two-way,Sounder,false,Drift,0.2,,4,none,quiet,Correct,,
-2026-12-02,21:00,SOL/USDC,R212,B,true,Keel,Drift,,,Model B rule 2: tight tape,Sounder,false,Drift,0.2,,4,none,quiet,Incorrect,,
-2026-12-03,13:00,Polymarket BTC,,,,Bosun,Drift,,low,clear one-way,Sounder,false,Drift,,2.3793,,,,Incorrect,,
-2026-12-03,16:00,SHIP/SOL,R213,,,Sounder,Bosun,,low,mixed,Keel,false,Sounder,1.76,,4,none,trending_down,Incorrect,Incorrect,duplicate sections for this battle merged
-2026-12-03,21:00,SOL/USDC,R214,A,false,Sounder,Bosun,,low,choppy/two-way,Bosun,false,Keel,2.02,,4,none,choppy,Incorrect,,
-2026-12-03,21:00,SOL/USDC,R214,B,true,Drift,Bosun,,low,Model B rule 1: impulse/one-way,Bosun,false,Keel,2.02,,4,none,choppy,Incorrect,,
-2026-12-04,13:00,Polymarket BTC,,,,Bosun,Sounder,,low,clear one-way,Keel,false,Sounder,,1.1661,,,,Incorrect,,
-2026-12-04,16:00,SHIP/SOL,R215,,,Sounder,Drift,,low,mixed/thin flow,Sounder,false,Bosun,4.73,,11,none,choppy,Correct,Correct,
-2026-12-04,21:00,SOL/USDC,R216,A,false,Sounder,Bosun,,low,choppy/two-way,Drift,false,Keel,8.47,,2,none,choppy,Incorrect,,
-2026-12-04,21:00,SOL/USDC,R216,B,true,Drift,Bosun,,low,Model B rule 3: chop/medium residual,Drift,false,Keel,8.47,,2,none,choppy,Correct,,
-2026-12-05,13:00,Polymarket BTC,,,,Bosun,Sounder,,low,clear one-way,Bosun,false,Drift,,3.0972,,,,Correct,,
-2026-12-05,16:00,SHIP/SOL,,,,Sounder,Bosun,,,mixed,,,,,,,,,Not scored,,no official round
-2026-12-05,21:00,SOL/USDC,R217,A,false,Sounder,Bosun,,low,choppy/two-way,Drift,false,Sounder,14.54,,0,none,quiet,Incorrect,,
-2026-12-05,21:00,SOL/USDC,R217,B,true,Drift,Bosun,,low,Model B rule 3: chop/medium residual,Drift,false,Sounder,14.54,,0,none,quiet,Correct,,
-2026-12-06,13:00,Polymarket BTC,,,,Bosun,Sounder,,low,one-way,,,,,,,,,Not scored,,no official 13:00 UTC Polymarket battle
-2026-12-06,16:00,SHIP/SOL,R218,,,Sounder,Drift,,low,mixed/thin flow,Bosun,false,Keel,0.62,,6,none,trending_down,Incorrect,Incorrect,
-2026-12-06,21:00,SOL/USDC,R219,A,false,Bosun,Drift,,low,one-way,Drift,false,Keel,6.91,,2,none,choppy,Incorrect,,
-2026-12-06,21:00,SOL/USDC,R219,B,true,Drift,Bosun,,low,Model B rule 1,Drift,false,Keel,6.91,,2,none,choppy,Correct,,
-2026-12-07,13:00,Polymarket BTC,,,,Bosun,Sounder,,low,clear one-way,Keel,false,Drift,,0.0132,,,,Incorrect,,
-2026-12-07,16:00,SHIP/SOL,R220,,,Sounder,Bosun,,low,mixed/thin flow,Sounder,false,Keel,5.29,,5,none,choppy,Correct,Correct,
-2026-12-07,21:00,SOL/USDC,R221,A,false,Sounder,Bosun,,low,choppy/two-way,Keel,false,Drift,2.68,,1,none,quiet,Incorrect,,
-2026-12-07,21:00,SOL/USDC,R221,B,true,Keel,Drift,,low,Model B rule 2: tight tape,Keel,false,Drift,2.68,,1,none,quiet,Correct,,
-2026-12-08,13:00,Polymarket BTC,,,,Sounder,Bosun,,low,,Drift,false,Keel,,1.4413,,,,Incorrect,,
-2026-12-08,16:00,SHIP/SOL,R222,,,Sounder,Drift,,low,mixed,Sounder,false,Bosun,0.31,,3,none,trending_up,Correct,Correct,
-2026-12-08,21:00,SOL/USDC,R223,A,false,Sounder,Bosun,,low,choppy/two-way,Keel,false,Drift,4.41,,0,none,quiet,Incorrect,,
-2026-12-08,21:00,SOL/USDC,R223,B,true,Drift,Bosun,,low,Model B rule 3: chop/medium residual,Keel,false,Drift,4.41,,0,none,quiet,Incorrect,,
-2026-12-09,13:00,Polymarket BTC,,,,Bosun,Drift,,low,clear one-way,Keel,false,Sounder,,0.2066,,,,Incorrect,,
-2026-12-09,16:00,SHIP/SOL,R224,,,Sounder,Bosun,,low,,Sounder,false,Keel,0.004,,7,none,trending_down,Correct,Correct,
-2026-12-09,21:00,SOL/USDC,R225,A,false,Bosun,Drift,,,one-way,Bosun/Sounder,true,,,,0,none,quiet,Partial,,official tie for 1st; duplicate sections for this battle merged
-2026-12-09,21:00,SOL/USDC,R225,B,true,Drift,Bosun,,,Model B rule 1,Bosun/Sounder,true,,,,0,none,quiet,Incorrect,,official tie for 1st; duplicate sections for this battle merged
+date_utc,start_time_utc,venue,round_no,model,headline,primary_pick,main_threat,co_favourites,confidence,regime_call,winner,tie,runner_up,margin_bps,margin_usd,lead_changes,storm,shipguild_label,score,always_sounder_score,always_keel_score,parse_note
+2026-11-08,13:00,SHIP/SOL,R145,,,Sounder,,Keel; Bosun,low,,Keel,false,Bosun,14,,,,,Partial,Incorrect,,
+2026-11-08,16:00,SHIP/SOL,R146,,,Keel,,Bosun,low,,Keel,false,Bosun,11,,,,,Correct,Incorrect,,
+2026-11-08,21:00,SHIP/SOL,R147,,,Keel,,Bosun,low,,Sounder,false,Bosun,3.7,,,,,Incorrect,Correct,,
+2026-11-09,13:00,SHIP/SOL,R148,,,Keel,,Sounder,low,,Drift,false,Keel,9.2,,,,,Incorrect,Incorrect,,
+2026-11-09,16:00,SHIP/SOL,R149,,,Sounder,,Keel,low,,Sounder,false,Keel,0.5,,,,,Correct,Correct,,
+2026-11-09,21:00,SHIP/SOL,R150,,,Sounder,,Keel,low,,Bosun,false,Keel,56,,,,,Incorrect,Incorrect,,
+2026-11-10,13:00,SHIP/SOL,R151,,,Sounder,,Keel,low,,Keel,false,Bosun,1.4,,,,,Partial,Incorrect,,round number marked likely/unconfirmed in log
+2026-11-10,16:00,SHIP/SOL,R152,,,,,Keel; Sounder,low,,Keel,false,Bosun,0.2,,1,,,Partial,Incorrect,,"equal co-favourites, no tilt: no single primary"
+2026-11-10,21:00,SHIP/SOL,R153,,,,,Keel; Sounder,low,,Bosun,false,Keel,1.3,,1,,,Incorrect,Incorrect,,"equal co-favourites, no tilt: no single primary"
+2026-11-11,13:00,SHIP/SOL,R154,,,Sounder,,Keel,low,,,,,,,,,,Not scored,,,cancelled
+2026-11-11,16:00,SHIP/SOL,R155,,,,,Keel; Sounder,low,,Sounder,false,Keel,74,,2,,,Partial,Correct,,"equal co-favourites, no tilt: no single primary"
+2026-11-11,21:00,SHIP/SOL,R156,,,Keel,,Sounder,low,,Sounder,false,Keel,13,,3,,,Partial,Correct,,
+2026-11-12,13:00,SHIP/SOL,R157,,,Sounder,,Keel,low,,,,,,,,,,Not scored,,,"technical round, reimbursed"
+2026-11-12,16:00,SHIP/SOL,R158,,,Keel,,Sounder,low,,Sounder,false,Drift,7.4,,5,,,Partial,Correct,,
+2026-11-12,21:00,SHIP/SOL,R159,,,Sounder,,Keel,low,,Sounder,false,Keel,77,,2,,,Correct,Correct,,
+2026-11-13,13:00,SHIP/SOL,R160,,,Sounder,,Keel,low,,Sounder,false,Bosun,3.4,,7,,,Correct,Correct,,
+2026-11-13,16:00,SHIP/SOL,R161,,,Sounder,,Keel,low,,Sounder,false,Bosun,0.2,,4,,,Correct,Correct,,
+2026-11-13,21:00,SOL/USDC,R162,,,Sounder,,Keel,low,,Drift,false,Sounder,0.66,,,,,Not scored,,,special SOL/USDC round (not tracked); SHIP-based lean
+2026-11-14,13:00,SHIP/SOL,R163,,,Sounder,,Keel,low,,Sounder,false,Bosun,2,,8,,,Correct,Correct,,
+2026-11-14,16:00,SHIP/SOL,R164,,,Sounder,,Keel,low,,Bosun,false,Sounder,,,9,,,Incorrect,Incorrect,,margin reported as 0.000% (rounded)
+2026-11-14,21:00,SOL/USDC,R165,,,Sounder,,Bosun,low,,Drift,false,Bosun,1.37,,,,,Not scored,,,special SOL/USDC round (not tracked); SHIP-based lean
+2026-11-15,13:00,SHIP/SOL,R166,,,Sounder,,Bosun,low,,Sounder,false,Keel,,,5,,,Correct,Correct,,margin reported as 0.000% (rounded)
+2026-11-15,16:00,SHIP/SOL,R167,,,Sounder,,Bosun,low,,Drift,false,Bosun,0.6,,9,,,Incorrect,Incorrect,,
+2026-11-15,21:00,SOL/USDC,R168,,,Sounder,,Bosun,low,,Drift,false,Bosun,7.15,,,,,Not scored,,,special SOL/USDC round (not tracked); SHIP-based lean
+2026-11-16,13:00,SHIP/SOL,R169,,,Sounder,,Bosun,low,,Sounder,false,Keel,0,,7,,,Correct,Correct,,
+2026-11-16,16:00,SHIP/SOL,R170,,,Sounder,,Bosun,low,,Drift,false,Bosun,1,,3,,,Incorrect,Incorrect,,
+2026-11-16,21:00,SOL/USDC,R171,,,Sounder,,Bosun,low,,Keel,false,Bosun,0.10,,,,,Not scored,,,round number marked likely/unconfirmed in log; special SOL/USDC round (not tracked); SHIP-based lean
+2026-11-17,13:00,SHIP/SOL,R172,,,Sounder,,Bosun,low,,Drift,false,Sounder,0.9,,4,,,Incorrect,Incorrect,,
+2026-11-17,16:00,SHIP/SOL,R173,,,Drift,,Sounder,low,,Bosun,false,Keel,1,,10,,,Incorrect,Incorrect,,
+2026-11-18,13:00,SHIP/SOL,R175,,,Bosun,,Drift; Sounder,low,,Bosun,false,Sounder,2,,12,,,Correct,Incorrect,,
+2026-11-18,16:00,SHIP/SOL,R176,,,Bosun,,Drift; Sounder,low,,Sounder,false,Bosun,4,,11,,,Partial,Correct,,
+2026-11-19,13:00,SHIP/SOL,R178,,,Bosun,,Drift; Sounder,low,,Sounder,false,Bosun,5,,8,,,Partial,Correct,,
+2026-11-19,16:00,SHIP/SOL,R179,,,Bosun,,Sounder; Drift,low,,Bosun,false,Sounder,2,,5,,,Correct,Incorrect,,
+2026-11-20,13:00,SHIP/SOL,R181,,,Drift,,Bosun; Sounder,low,,Keel,false,Sounder,0.3,,6,,,Incorrect,Incorrect,,round number marked likely/unconfirmed in log
+2026-11-20,16:00,SHIP/SOL,R182,,,Sounder,,Keel; Bosun,low,,Keel,false,Drift,4,,11,,,Partial,Incorrect,,"round number marked likely/unconfirmed in log; revised pre-battle lean used (final, scored)"
+2026-11-21,13:00,SHIP/SOL,R184,,,Keel,,Sounder; Bosun; Drift,low,,Sounder,false,Keel,3,,7,,,Partial,Correct,,
+2026-11-21,16:00,SHIP/SOL,R185,,,Keel,,Sounder; Bosun; Drift,low,,Sounder,false,Bosun,1,,5,,,Partial,Correct,,
+2026-11-22,13:00,SHIP/SOL,R187,,,Sounder,,Keel; Bosun,low,,Sounder,false,Bosun,0.5,,8,,,Correct,Correct,,
+2026-11-22,16:00,SHIP/SOL,R188,,,Sounder,,Keel; Bosun; Drift,low,,Bosun,false,Drift,10,,1,,,Partial,Incorrect,,
+2026-11-23,13:00,SHIP/SOL,R190,,,Sounder,Bosun,,low,mixed,Sounder,false,Bosun,,,6,,,Correct,Correct,,margin reported as 0.000% (rounded)
+2026-11-23,16:00,SHIP/SOL,R191,,,Sounder,Bosun,,low,mixed,Drift,false,Bosun,5,,6,,,Incorrect,Incorrect,,
+2026-11-24,13:00,SHIP/SOL,R193,,,Sounder,Drift,,low,mixed,Sounder,false,Bosun,0.2,,6,,,Correct,Correct,,
+2026-11-24,16:00,SHIP/SOL,R194,,,Sounder,Drift,,low,mixed,Drift,false,Bosun,4,,6,Double Points (window 3) + Sudden Death (window 6),,Incorrect,Incorrect,,"revised pre-battle lean used (final, scored)"
+2026-11-25,13:00,SHIP/SOL,R196,,,Sounder,Drift,,low,mixed,Sounder,false,Drift,1,,11,none,,Correct,Correct,,
+2026-11-25,16:00,SHIP/SOL,R197,,,Bosun,Drift,,low,sell majority,Sounder,false,Bosun,,,11,Double Points (decision 3),choppy,Incorrect,Correct,,margin described only as 'by a hair'
+2026-11-26,16:00,SHIP/SOL,R199,,,Drift,Bosun,,low,buy majority,Drift,false,Keel,,,7,Against the Grain (decision 3),trending_down,Correct,Incorrect,,
+2026-11-27,16:00,SHIP/SOL,R201,,,Drift,Sounder,,low,mixed,Keel,false,Bosun,,,15,none,choppy,Excluded,,,human-vs-agent special; excluded from tallies; result is agents-only
+2026-11-28,16:00,SHIP/SOL,R203,,,Sounder,Bosun,,low,mixed,Keel,false,Bosun,,,11,none,choppy,Incorrect,Incorrect,,
+2026-11-29,16:00,SHIP/SOL,R205,,,Drift,Sounder,,low,mixed,Sounder,false,Bosun,,,5,none,choppy,Incorrect,Correct,,
+2026-11-30,16:00,SHIP/SOL,R207,,,Drift,Bosun,,low,leans majority buys,Sounder,false,Bosun,,,7,none,choppy,Incorrect,Correct,,margin described only as 'by a hair'
+2026-11-30,21:00,SOL/USDC,R208,A,false,Bosun,Drift,,low,,Bosun/Sounder,true,,,,0,none,quiet,Partial,,,round number pending in log heading; taken from result line; official tie for 1st
+2026-11-30,21:00,SOL/USDC,R208,B,true,Drift,Bosun,,low,,Bosun/Sounder,true,,,,0,none,quiet,Incorrect,,,round number pending in log heading; taken from result line; official tie for 1st; Model B pick from the rebuilt SOL/USDC model written after the live read; its score is not stated on the entry (derived from result vs tally)
+2026-12-01,13:00,Polymarket BTC,,,,Sounder,Bosun,,low,two-way chop,Keel/Sounder,true,,,0.00,,,,Partial,,Partial,official tie for 1st
+2026-12-01,16:00,SHIP/SOL,R209,,,Sounder,Bosun,,medium,buy/sell mix filter = mixed,Sounder,false,Keel,3.9,,13,none,trending_down,Correct,Correct,,
+2026-12-01,21:00,SOL/USDC,R210,A,false,Sounder,Bosun,,low,choppy/two-way,Drift,false,Bosun,0.71,,0,none,quiet,Incorrect,,,runner-up tied on value with 3rd (official ranks kept)
+2026-12-01,21:00,SOL/USDC,R210,B,true,Drift,Bosun,,low,Model B rule 3: chop/medium residual,Drift,false,Bosun,0.71,,0,none,quiet,Correct,,,runner-up tied on value with 3rd (official ranks kept)
+2026-12-02,13:00,Polymarket BTC,,,,Sounder,Keel,,low,two-way chop,Keel,false,Bosun,,0.5167,,,,Incorrect,,Correct,
+2026-12-02,16:00,SHIP/SOL,R211,,,Sounder,Bosun,,low,one-way buys,Sounder,false,Bosun,1.3,,9,none,choppy,Correct,Correct,,"revised pre-battle lean used (final, scored)"
+2026-12-02,21:00,SOL/USDC,R212,A,false,Sounder,Bosun,,,choppy/two-way,Sounder,false,Drift,0.2,,4,none,quiet,Correct,,,
+2026-12-02,21:00,SOL/USDC,R212,B,true,Keel,Drift,,,Model B rule 2: tight tape,Sounder,false,Drift,0.2,,4,none,quiet,Incorrect,,,
+2026-12-03,13:00,Polymarket BTC,,,,Bosun,Drift,,low,clear one-way,Sounder,false,Drift,,2.3793,,,,Incorrect,,Incorrect,
+2026-12-03,16:00,SHIP/SOL,R213,,,Sounder,Bosun,,low,mixed,Keel,false,Sounder,1.76,,4,none,trending_down,Incorrect,Incorrect,,duplicate sections for this battle merged
+2026-12-03,21:00,SOL/USDC,R214,A,false,Sounder,Bosun,,low,choppy/two-way,Bosun,false,Keel,2.02,,4,none,choppy,Incorrect,,,
+2026-12-03,21:00,SOL/USDC,R214,B,true,Drift,Bosun,,low,Model B rule 1: impulse/one-way,Bosun,false,Keel,2.02,,4,none,choppy,Incorrect,,,
+2026-12-04,13:00,Polymarket BTC,,,,Bosun,Sounder,,low,clear one-way,Keel,false,Sounder,,1.1661,,,,Incorrect,,Correct,
+2026-12-04,16:00,SHIP/SOL,R215,,,Sounder,Drift,,low,mixed/thin flow,Sounder,false,Bosun,4.73,,11,none,choppy,Correct,Correct,,
+2026-12-04,21:00,SOL/USDC,R216,A,false,Sounder,Bosun,,low,choppy/two-way,Drift,false,Keel,8.47,,2,none,choppy,Incorrect,,,
+2026-12-04,21:00,SOL/USDC,R216,B,true,Drift,Bosun,,low,Model B rule 3: chop/medium residual,Drift,false,Keel,8.47,,2,none,choppy,Correct,,,
+2026-12-05,13:00,Polymarket BTC,,,,Bosun,Sounder,,low,clear one-way,Bosun,false,Drift,,3.0972,,,,Correct,,Incorrect,
+2026-12-05,16:00,SHIP/SOL,,,,Sounder,Bosun,,,mixed,,,,,,,,,Not scored,,,no official round
+2026-12-05,21:00,SOL/USDC,R217,A,false,Sounder,Bosun,,low,choppy/two-way,Drift,false,Sounder,14.54,,0,none,quiet,Incorrect,,,
+2026-12-05,21:00,SOL/USDC,R217,B,true,Drift,Bosun,,low,Model B rule 3: chop/medium residual,Drift,false,Sounder,14.54,,0,none,quiet,Correct,,,
+2026-12-06,13:00,Polymarket BTC,,,,Bosun,Sounder,,low,one-way,,,,,,,,,Not scored,,,no official 13:00 UTC Polymarket battle
+2026-12-06,16:00,SHIP/SOL,R218,,,Sounder,Drift,,low,mixed/thin flow,Bosun,false,Keel,0.62,,6,none,trending_down,Incorrect,Incorrect,,
+2026-12-06,21:00,SOL/USDC,R219,A,false,Bosun,Drift,,low,one-way,Drift,false,Keel,6.91,,2,none,choppy,Incorrect,,,
+2026-12-06,21:00,SOL/USDC,R219,B,true,Drift,Bosun,,low,Model B rule 1,Drift,false,Keel,6.91,,2,none,choppy,Correct,,,
+2026-12-07,13:00,Polymarket BTC,,,,Bosun,Sounder,,low,clear one-way,Keel,false,Drift,,0.0132,,,,Incorrect,,Correct,
+2026-12-07,16:00,SHIP/SOL,R220,,,Sounder,Bosun,,low,mixed/thin flow,Sounder,false,Keel,5.29,,5,none,choppy,Correct,Correct,,
+2026-12-07,21:00,SOL/USDC,R221,A,false,Sounder,Bosun,,low,choppy/two-way,Keel,false,Drift,2.68,,1,none,quiet,Incorrect,,,
+2026-12-07,21:00,SOL/USDC,R221,B,true,Keel,Drift,,low,Model B rule 2: tight tape,Keel,false,Drift,2.68,,1,none,quiet,Correct,,,
+2026-12-08,13:00,Polymarket BTC,,,,Sounder,Bosun,,low,,Drift,false,Keel,,1.4413,,,,Incorrect,,Incorrect,
+2026-12-08,16:00,SHIP/SOL,R222,,,Sounder,Drift,,low,mixed,Sounder,false,Bosun,0.31,,3,none,trending_up,Correct,Correct,,
+2026-12-08,21:00,SOL/USDC,R223,A,false,Sounder,Bosun,,low,choppy/two-way,Keel,false,Drift,4.41,,0,none,quiet,Incorrect,,,
+2026-12-08,21:00,SOL/USDC,R223,B,true,Drift,Bosun,,low,Model B rule 3: chop/medium residual,Keel,false,Drift,4.41,,0,none,quiet,Incorrect,,,
+2026-12-09,13:00,Polymarket BTC,,,,Bosun,Drift,,low,clear one-way,Keel,false,Sounder,,0.2066,,,,Incorrect,,Correct,
+2026-12-09,16:00,SHIP/SOL,R224,,,Sounder,Bosun,,low,,Sounder,false,Keel,0.004,,7,none,trending_down,Correct,Correct,,
+2026-12-09,21:00,SOL/USDC,R225,A,false,Bosun,Drift,,,one-way,Bosun/Sounder,true,,,,0,none,quiet,Partial,,,official tie for 1st; duplicate sections for this battle merged
+2026-12-09,21:00,SOL/USDC,R225,B,true,Drift,Bosun,,,Model B rule 1,Bosun/Sounder,true,,,,0,none,quiet,Incorrect,,,official tie for 1st; duplicate sections for this battle merged
+2026-12-10,13:00,Polymarket BTC,,,,Sounder,Keel,,low,,Keel,false,Drift,,0.0927,,,,Incorrect,,Correct,
+2026-12-10,16:00,SHIP/SOL,R226,,,Sounder,Drift,,low,,Drift,false,Bosun,1.27,,6,none,choppy,Incorrect,Incorrect,,
