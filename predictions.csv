@@ -89,3 +89,5 @@ date_utc,start_time_utc,venue,round_no,model,headline,primary_pick,main_threat,c
 2026-12-09,21:00,SOL/USDC,R225,B,true,Drift,Bosun,,,Model B rule 1,Bosun/Sounder,true,,,,0,none,quiet,Incorrect,,,official tie for 1st; duplicate sections for this battle merged
 2026-12-10,13:00,Polymarket BTC,,,,Sounder,Keel,,low,,Keel,false,Drift,,0.0927,,,,Incorrect,,Correct,
 2026-12-10,16:00,SHIP/SOL,R226,,,Sounder,Drift,,low,,Drift,false,Bosun,1.27,,6,none,choppy,Incorrect,Incorrect,,
+2026-12-10,21:00,SOL/USDC,R227,A,false,Bosun,Drift,,low,,Drift,false,,0.03,,2,none,quiet,Incorrect,,,
+2026-12-10,21:00,SOL/USDC,R227,B,true,Drift,Bosun,,low,Model B rule 1: impulse/one-way,Drift,false,,0.03,,2,none,quiet,Correct,,,
