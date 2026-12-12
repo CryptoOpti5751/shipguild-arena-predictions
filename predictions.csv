@@ -91,3 +91,7 @@ date_utc,start_time_utc,venue,round_no,model,headline,primary_pick,main_threat,c
 2026-12-10,16:00,SHIP/SOL,R226,,,Sounder,Drift,,low,,Drift,false,Bosun,1.27,,6,none,choppy,Incorrect,Incorrect,,
 2026-12-10,21:00,SOL/USDC,R227,A,false,Bosun,Drift,,low,,Drift,false,,0.03,,2,none,quiet,Incorrect,,,
 2026-12-10,21:00,SOL/USDC,R227,B,true,Drift,Bosun,,low,Model B rule 1: impulse/one-way,Drift,false,,0.03,,2,none,quiet,Correct,,,
+2026-12-11,13:00,Polymarket BTC,,,,Sounder,Keel,,low,,Bosun,false,,,,,,,Incorrect,,Incorrect,
+2026-12-11,16:00,SHIP/SOL,R228,,,Sounder,Drift,,low,mixed,Sounder,false,,,,5,,,Pending,,,
+2026-12-11,21:00,SOL/USDC,R229,A,false,Sounder,Bosun,,low,choppy/two-way,Bosun,false,,1.07,,1,none,choppy,Incorrect,,,
+2026-12-11,21:00,SOL/USDC,R229,B,true,Drift,Bosun,,low,Model B rule 3: chop/medium residual,Bosun,false,,1.07,,1,none,choppy,Incorrect,,,
